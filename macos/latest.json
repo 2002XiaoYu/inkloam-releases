@@ -1,15 +1,15 @@
 {
-  "version": "2.14.24",
-  "notes": "墨壤 2.14.24 · macOS",
-  "pub_date": "2026-12-25T06:40:17.099Z",
+  "version": "2.14.26",
+  "notes": "墨壤 2.14.26 · macOS",
+  "pub_date": "2026-12-25T20:10:32.237Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/2002XiaoYu/inkloam-releases/releases/download/v2.14.24-macos/Inkloam_2.14.24_macos_arm64_updater.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm9xdkRUVzQ0SDNVUXJqcnNwb1hacEZqOWJSK2ZnZ3RSV0FSdW5zeFA3M2IwQ2lCbG9IVkF1MXRzK2FGTjBKYkpHU1d2WUhGOGw3ZEN5Slh3a0VlKzdKMXdkWS9BRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwODE2CWZpbGU6SW5rbG9hbV8yLjE0LjI0X21hY29zX2FybTY0X3VwZGF0ZXIuYXBwLnRhci5negpYc2xKNStVbWVmVW1MeEloaVpWbWRqYnVpNGd1U1B0WjJweUxaTFdCWmd4K0cyMzJLQ0J3bXBBL1BUZ2JldDluNHZWV2V5eHl1MHZUSTFhQlc1STFEUT09Cg=="
+      "url": "https://github.com/2002XiaoYu/inkloam-releases/releases/download/v2.14.26-macos/Inkloam_2.14.26_macos_arm64_updater.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm9xdkRUVzQ0SDA3SGZ2RVQvWmwzMDNlV0E5aGVVUGJiR2NMRVFsNmNXYkYzMEtCRlFnd0o0VFJSMEVNeEtDeGZscm84RXZPR09ma01abWxNNE16dmJLYW1tdHVxZmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI5NDMxCWZpbGU6SW5rbG9hbV8yLjE0LjI2X21hY29zX2FybTY0X3VwZGF0ZXIuYXBwLnRhci5negpSQWJJWElWcEJ2RjV2ejlkN3BRbFVqc0NENnFtQVk1Q21iNUZ1TnBYNnJrTHNpMUlMdDVvaXJPRU5pS3ZHNGY2bXdVVmUxYllsaVQ0aW9vL0FXWjJEQT09Cg=="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/2002XiaoYu/inkloam-releases/releases/download/v2.14.24-macos/Inkloam_2.14.24_macos_x64_updater.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm9xdkRUVzQ0SDc0ZG1hbnI5WXhMM0VINWtTbndBck9EMTRHSU9BV0pvazYvbmRDS2tldXVvT01aOGEydU10T1BXMU0vTytuT2wvZkx6NXlwelVXTVNMSmVZd2JDYmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwODE2CWZpbGU6SW5rbG9hbV8yLjE0LjI0X21hY29zX3g2NF91cGRhdGVyLmFwcC50YXIuZ3oKR0U5NmY2SVZCK25WbXZnaUtzSmFWMVczRHNIM2NpMjVXWmI3SzlZS3oxQWVWaFJ2NTdaWnhiNDFZRjM1c1JlWnk1ZlJKS2FwM0tHWWxPUmpnWFBtQkE9PQo="
+      "url": "https://github.com/2002XiaoYu/inkloam-releases/releases/download/v2.14.26-macos/Inkloam_2.14.26_macos_x64_updater.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTWm9xdkRUVzQ0SCs3ZUo3L1VBaWxoVnhFM0ZtZ1RPcmJCS3l4T3ptOW1hQTR0U0J3UVdodHFZUyttTVNKWnVKM3JiekNEenp3ckJSbU1NMTN6Mm1RN2VOZ0VrdHdnendBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI5NDMxCWZpbGU6SW5rbG9hbV8yLjE0LjI2X21hY29zX3g2NF91cGRhdGVyLmFwcC50YXIuZ3oKR2ZxUHFUYk8wMFI4OGFxL1pyeHFOc1ZEdXdKODVOeHM5K0EzYzJ4blVjTFYycmtCZ3BlTmhlU1FCMk4zaWNuUVQ2THllcjRoZnNXUTVzWlNIY0VnQ3c9PQo="
     }
   }
 }
